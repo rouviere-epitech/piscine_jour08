@@ -17,11 +17,3 @@ char *my_strdup(char const *src)
     my_strcpy(dest, src);
     return dest;
 }
-
-int main(void)
-{
-    char *res = my_strdup("Hello");
-
-    printf("%s\n", res);
-    return 0;
-}
