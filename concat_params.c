@@ -10,6 +10,7 @@
 #include <stdlib.h>
 int my_strlen(char const *str);
 char *my_strcat(char *dest, char const *src);
+int my_putstr(char *src);
 
 char *concat_params(int argc, char **argv)
 {
